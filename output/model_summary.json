@@ -1,0 +1,39 @@
+{
+  "material": "Grade 91 (9Cr-1Mo-V-Nb)",
+  "condition": "Normalized + Tempered",
+  "database": {
+    "tensile_records": 56,
+    "creep_records": 78,
+    "fatigue_records": 45,
+    "creep_fatigue_records": 108,
+    "sources": 7
+  },
+  "larson_miller": {
+    "C": 30.0,
+    "poly_order": 2,
+    "coefficients": [
+      2409.9777214017163,
+      -18237.18563369833,
+      55670.88979279246
+    ],
+    "R2": 0.9985,
+    "N_data": 78,
+    "R2_bootstrap_95CI": [
+      0.9979,
+      0.999
+    ]
+  },
+  "norton": {
+    "A": 24710000.0,
+    "n": 9.42,
+    "Q_kJ_mol": 516.0,
+    "R2": 0.9925
+  },
+  "loocv": {
+    "RMSE": 78.65609849637684,
+    "MAE": 70.7189715848355,
+    "max_error": 148.2911402803984,
+    "mean_bias": -0.12100137770119965
+  },
+  "outliers_detected": 0
+}

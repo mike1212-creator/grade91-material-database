@@ -1,0 +1,97 @@
+{
+  "NIMS-CDS-43A": {
+    "title": "Creep data sheet for 9Cr-1Mo-V-Nb steel tubes, plates and pipe",
+    "authors": "Sawada, K. et al.",
+    "institution": "National Institute for Materials Science, Japan",
+    "journal": "Science and Technology of Advanced Materials: Methods",
+    "year": 2025,
+    "volume": "5(1)",
+    "doi": "10.1080/27660400.2025.2588872",
+    "license": "CC BY 4.0",
+    "heats_tested": [
+      "TAF",
+      "TCA",
+      "PAC",
+      "PAD",
+      "PBA",
+      "PBB"
+    ],
+    "test_standards": [
+      "JIS Z 2271 (Creep)",
+      "JIS Z 2241 (Tensile)",
+      "ASTM E8/E21 (Tensile)",
+      "ASTM E139 (Creep)"
+    ],
+    "nqa1_status": "qualified",
+    "notes": "Long-term creep data 450-725C up to 100,000+ hours. Tensile data RT-750C. Multi-heat dataset for tube, plate, pipe."
+  },
+  "ORNL-TM-12840": {
+    "title": "A Compilation of Tensile and Creep-Rupture Data for Modified 9Cr-1Mo Steel",
+    "authors": "Swindeman, R.W.; Santella, M.L.",
+    "institution": "Oak Ridge National Laboratory",
+    "year": 1998,
+    "test_standards": [
+      "ASTM E8 (Tensile)",
+      "ASTM E139 (Creep)"
+    ],
+    "nqa1_status": "qualified",
+    "notes": "Comprehensive compilation from US national program."
+  },
+  "ORNL-TM-2022-2781": {
+    "title": "Updated Grade 91 Creep-Fatigue Data Compilation",
+    "institution": "Oak Ridge National Laboratory",
+    "year": 2022,
+    "test_standards": [
+      "ASTM E606 (LCF)",
+      "ASTM E2714 (Creep-Fatigue)"
+    ],
+    "nqa1_status": "qualified",
+    "notes": "Recent compilation supporting ASME Sec III Div 5 code case."
+  },
+  "Fournier-2008": {
+    "title": "Creep-fatigue-oxidation interactions in a 9Cr-1Mo martensitic steel",
+    "authors": "Fournier, B. et al.",
+    "journal": "Int. J. Fatigue",
+    "year": 2008,
+    "volume": "30(10-11)",
+    "pages": "1797-1812",
+    "test_standards": [
+      "ASTM E606 (LCF)"
+    ],
+    "nqa1_status": "qualified_with_review",
+    "notes": "Peer-reviewed. Strain-controlled LCF. Coffin-Manson parameters published."
+  },
+  "Kimura-2009": {
+    "title": "Long-term creep deformation property of modified 9Cr-1Mo steel",
+    "authors": "Kimura, K.; Kushima, H.; Sawada, K.",
+    "journal": "Materials Science and Engineering A",
+    "year": 2009,
+    "volume": "510-511",
+    "pages": "58-63",
+    "test_standards": [
+      "JIS Z 2271"
+    ],
+    "nqa1_status": "qualified",
+    "notes": "NIMS long-term data. Documents Monkman-Grant relationship."
+  },
+  "Onizawa-2013": {
+    "title": "Effect of hold time on LCF and creep-fatigue of Mod. 9Cr-1Mo steel",
+    "authors": "Onizawa, T. et al.",
+    "journal": "Nuclear Engineering and Design",
+    "year": 2013,
+    "volume": "257",
+    "pages": "109-119",
+    "test_standards": [
+      "ASTM E2714"
+    ],
+    "nqa1_status": "qualified_with_review",
+    "notes": "Creep-fatigue with hold times 0-60 min. Hold-time reduction factors."
+  },
+  "ASME-SII-D": {
+    "title": "ASME Boiler & Pressure Vessel Code Section II Part D: Properties",
+    "institution": "ASME International",
+    "year": 2023,
+    "nqa1_status": "code_minimum",
+    "notes": "Code minimum values. Not test data \u2014 design allowables."
+  }
+}
